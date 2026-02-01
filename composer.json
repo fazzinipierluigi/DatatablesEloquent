@@ -1,0 +1,20 @@
+{
+    "name": "fazzinipierluigi/datatables-eloquent",
+    "description": "A Laravel library that uses Eloquent to process filters and sorting for the ColumnControl plugin for datatables.net.",
+    "type": "library",
+    "require": {
+        "laravel/framework": "^9.0|^10.0|^11.0|^12.0"
+    },
+    "license": "mit",
+    "autoload": {
+        "psr-4": {
+            "Fazzinipierluigi\\DatatablesEloquent\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Fazzini Pierluigi",
+            "email": "fazzinipierluigi@gmail.com"
+        }
+    ]
+}
